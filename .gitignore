@@ -1,0 +1,10 @@
+# compiled programs
+lexer
+main
+nibblec
+a.out
+*.dSYM/
+.vscode/
+
+# macOS
+.DS_Store
